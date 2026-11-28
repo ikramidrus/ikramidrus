@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, saya Muhammad Ikram Idrus 👋
+Mahasiswa D3 Rekayasa Perangkat Lunak Aplikasi, Universitas Telkom.
+Target: menjadi Software Engineer.
 
-<!--
-**ikramidrus/ikramidrus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skill Utama
+- Web Development (PHP, HTML, CSS, JavaScript)
+- Database (MySQL)
+- Git & GitHub
 
-Here are some ideas to get you started:
+## Proyek
+- [Masak-U](https://github.com/ikramidrus/web-masak) - Web resep masakan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hubungi Saya
+- LinkedIn: https://www.linkedin.com/in/muhammad-ikram-idrus-a7a595394?utm_source=share_via&utm_content=profile&utm_medium=member_ios
